@@ -63,7 +63,6 @@ return None
 
 my_list = [1,3,5,7,9]
 print(binary_seacrh(my_list,3))
-'''
 
 ### Mungkin itu  aja yang bisa dibahas kali ini, kita sudah belajar mulai dari pengertian Algoritma Searching, jenis-jenis Algoritma Searching, dan penerapan dalam kehidupan sehari-hari. Nantikan pembahasan selanjutnya ya! ^^
 
