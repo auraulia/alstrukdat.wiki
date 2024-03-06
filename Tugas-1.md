@@ -1,4 +1,5 @@
 # Algoritma Serching
+Wiki ini disusun untuk menyelesaikan tugas rangkuman 2 video pada LMS, jadi rangkumannya jadi satu bu, terima kasih
 ## Pengertian Algoritma
 Algoritma adalah sekumpulan instruksi untuk menyelesaikan tugas. Algoritma juga bisa disebut sebagai langkah-langkah untuk mengerjakan sesuatu
 
@@ -41,6 +42,28 @@ Ketika kita ingin membagi kertas origami menjadi 16 bagian. Linear Time akan mem
 
 ### Untuk mempermudah memahami kecepatan setiap Big O Notation yang telah dijelaskan tadi, maka akan kita bedah satu-satu di bawah ini.
 Ketika ingin membuat 16 kotak dari kertas origami tadi, Linear Time membutuhkan waktu 1.6s, hal ini diperoleh dari jumlah operasi dibagi dengan 10 yaitu 1,6 s. Perhitungan ini juga berlaku pada Big O Notation yang lain. Untuk Binary Time diperoleh 0.4s, O * Log n bisa menghasilkan 6.4s, Kuadrating bisa menghasilkan 25.6s, sedangkan factorial menghasilkan 66301 years(the slowest). Seperti yang telah dijelaskan sebelumnya, semakin bertambah elemennya maka Big O Notation juga akan semakin cepat. Misalnya ingin membagi atau melipat kertas menjadi 256 bagian. Maka Linear time akan menghasilkan 25.6s, Bianry Time 0.8s, O * Log n menghasilkan 3.4s, Kuadrating menghasilkan 1.8 jam, sedangkan factorial menghasilkan 8.6 x 10^548 tahun. Hal berikut ini adalah gambaran agar kecepatan Big O Notation dapat dipahami dengan mudah.
+
+## Binary Search dalam Python
+Pada Python Binary Search harus disusun dalam array dan berurutan dengan indeks pertama 0, indeks kedua 1, indeks ketiga 2, dan seterusnya. Berikut adalah contoh penerapan Binary Search di Python
+```
+def binary_seacrh(list,item):
+low = 0
+high = len(list)-1
+
+while low <= high:
+mid = (low + high) // 2
+guess = list[mid]
+if guess == item:
+return mid
+if guess > item:
+high = mid - 1
+else :
+low = mid + 1
+return None
+
+my_list = [1,3,5,7,9]
+print(binary_seacrh(my_list,3))
+'''
 
 ### Mungkin itu  aja yang bisa dibahas kali ini, kita sudah belajar mulai dari pengertian Algoritma Searching, jenis-jenis Algoritma Searching, dan penerapan dalam kehidupan sehari-hari. Nantikan pembahasan selanjutnya ya! ^^
 
